@@ -1,0 +1,39 @@
+
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.box {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-left: 3px solid grey;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 1.5em;
+    margin: 0 0 10px;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 24;
+    margin: 0;
+    color: #333;
+}
+.heading{
+    font-weight: bolder;
+    margin-top: 20px;
+}

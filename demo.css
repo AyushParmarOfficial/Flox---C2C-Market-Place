@@ -1,0 +1,69 @@
+.box {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Center items vertically */
+    padding: 20px; /* Add some padding */
+    background-color: #f9f9f9; /* Optional: background color for the box */
+    border: 1px solid #ddd; /* Optional: border for the box */
+    border-radius: 5px; /* Optional: rounded corners */
+}
+
+.box i {
+    color: darkgrey; /* Set icon color to dark grey */
+    font-size: 24px; /* Adjust icon size as needed */
+    margin-right: 15px; /* Space between icon and text */
+}
+
+.box a {
+    flex-grow: 1; /* Allow the link to take up remaining space */
+    text-align: center; /* Center text within the link */
+    text-decoration: none; /* Remove underline from link */
+    color: black; /* Set text color */
+}
+
+.box h2 {
+    margin: 0; /* Remove default margin */
+    font-size: 24px; /* Adjust font size as needed */
+}
+
+.box p {
+    margin: 0; /* Remove default margin */
+    font-size: 14px; /* Adjust font size as needed */
+}
+body {
+    margin: 0; /* Remove default margin */
+    height: 100vh; /* Full height of the viewport */
+    overflow: hidden; /* Prevent scrolling */
+}
+
+.box {
+    position: relative; /* Position relative for the pseudo-element */
+    z-index: 1; /* Ensure the box content is above the overlay */
+    padding: 20px; /* Add some padding */
+    color: white; /* Text color for visibility */
+}
+
+.box::before {
+    content: ""; /* Required for pseudo-element */
+    position: absolute; /* Position it absolutely */
+    top: 0; /* Align to the top */
+    left: 0; /* Align to the left */
+    right: 0; /* Align to the right */
+    bottom: 0; /* Align to the bottom */
+    background-image: url('footer_image.jpg'); /* Set your background image */
+    background-size: cover; /* Cover the entire box */
+    background-position: center; /* Center the image */
+    filter: blur(8px); /* Apply blur effect */
+    z-index: -1; /* Send the overlay behind the content */
+    background-color: rgba(128, 128, 128, 0.5); /* Gray overlay with opacity */
+    position: absolute;
+}
+
+.overlay {
+    background-color: rgba(128, 128, 128, 0.5); /* Gray overlay with opacity */
+    position: absolute; /* Position it absolutely */
+    top: 0; /* Align to the top */
+    left: 0; /* Align to the left */
+    right: 0; /* Align to the right */
+    bottom: 0; /* Align to the bottom */
+    z-index: -1; /* Send the overlay behind the content */
+}
